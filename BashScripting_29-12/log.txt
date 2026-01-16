@@ -1,0 +1,7 @@
+total 0
+drwxrwxrwx 1 tomar tomar 4096 Dec 29 17:19 countfile
+drwxrwxrwx 1 tomar tomar 4096 Dec 29 17:09 countingdirectoryfile
+drwxrwxrwx 1 tomar tomar 4096 Dec 29 18:09 forloop_counline
+-rwxrwxrwx 1 tomar tomar  194 Dec 29 17:36 forloop_demo.sh
+-rwxrwxrwx 1 tomar tomar    0 Dec 30 15:03 log.txt
+-rwxrwxrwx 1 tomar tomar  103 Dec 29 16:09 whileloop.sh

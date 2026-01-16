@@ -1,0 +1,5 @@
+testscript.sh: line 1: 1: command not found
+testscript.sh: line 2: 2: command not found
+tar: Removing leading `/' from member names
+./script.sh: line 16: 0: command not found
+testscript.sh: line 9: 1: command not found

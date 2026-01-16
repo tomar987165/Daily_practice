@@ -1,0 +1,6 @@
+/mnt/c/Users/Admin/PW_FIles/BashScripting_25-12/BackupDirectory/
+/mnt/c/Users/Admin/PW_FIles/BashScripting_25-12/BackupDirectory/file.txt
+0
+/mnt/c/Users/Admin/PW_FIles/BashScripting_25-12/BackupDirectory has been completed sucessfully at /mnt/c/Users/Admin/PW_FIles/BashScripting_25-12 on 30-12-2025
+1
+Something went wrong
